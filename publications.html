@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>논문 | Motion Control Lab</title>
+<meta name="description" content="Motion Control Lab의 저널·학회 논문을 팀과 연도별로 찾아보세요.">
+<meta property="og:title" content="논문 | Motion Control Lab">
+<meta property="og:description" content="Motion Control Lab의 저널·학회 논문을 팀과 연도별로 찾아보세요.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a3f58">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/site.css?v=9">
+<script>{const h=document.documentElement;h.classList.add("js");let l;try{l=localStorage.getItem("mcl-lang")}catch{}h.dataset.lang=h.lang=l||(/^ko/.test(navigator.language)?"ko":"en")}</script>
+</head>
+<body data-page="publications" data-title-en="Publications | Motion Control Lab">
+<a class="skip" href="#main">본문으로 / Skip to content</a>
+<header class="top" id="top"></header>
+<main id="main">
+<section><div class="wrap page" style="padding-bottom:0"><div class="head"><div><h1 class="word"><span lang="ko">논문</span><span lang="en">Publications</span></h1><p class="lead"><span lang="ko">막대나 버튼을 눌러 연도와 팀별로 골라 보세요.</span><span lang="en">Pick a year from the chart or a team below.</span></p></div><div class="key"><span style="--c:var(--navy)"><span lang="ko">저널</span><span lang="en">Journal</span></span><span style="--c:var(--gray)"><span lang="ko">학회</span><span lang="en">Conference</span></span></div></div>
+<div class="years" id="years"></div>
+<div class="filters"><div class="row"><b><span lang="ko">종류</span><span lang="en">Type</span></b><div class="chips" id="kind"></div></div><div class="row"><b><span lang="ko">팀·주제</span><span lang="en">Team</span></b><div class="chips" id="team"></div></div><div class="row"><b><span lang="ko">찾기</span><span lang="en">Find</span></b><div class="two"><select class="field" id="year" aria-label="연도 / Year"></select><input class="field" id="q" type="search" aria-label="검색 / Search"></div></div></div></div></section>
+<div class="bar" id="bar"><div class="wrap"><span id="count" aria-live="polite"></span><button id="reset"><span lang="ko">필터 모두 풀기</span><span lang="en">Clear filters</span></button></div></div>
+<div class="wrap" id="list" style="padding-bottom:96px;min-height:70vh"></div>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="data/publications.js?v=9"></script>
+<script src="data/teams.js?v=9"></script>
+<script src="js/app.js?v=9"></script>
+<script src="js/publications.js?v=9"></script>
+</body>
+</html>

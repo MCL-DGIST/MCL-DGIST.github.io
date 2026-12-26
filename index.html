@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion Control Lab | DGIST 모션제어 연구실</title>
+<meta name="description" content="DGIST 로봇및기계전자공학과 Motion Control Lab. 로봇, 정밀 기계, 자동차를 정확하고 안전하게 움직이는 제어를 연구합니다.">
+<meta property="og:title" content="Motion Control Lab | DGIST 모션제어 연구실">
+<meta property="og:description" content="DGIST 로봇및기계전자공학과 Motion Control Lab. 로봇, 정밀 기계, 자동차를 정확하고 안전하게 움직이는 제어를 연구합니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a3f58">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/site.css?v=9">
+<script>{const h=document.documentElement;h.classList.add("js");let l;try{l=localStorage.getItem("mcl-lang")}catch{}h.dataset.lang=h.lang=l||(/^ko/.test(navigator.language)?"ko":"en")}</script>
+</head>
+<body data-page="index" data-title-en="Motion Control Lab | DGIST">
+<a class="skip" href="#main">본문으로 / Skip to content</a>
+<header class="top" id="top"></header>
+<main id="main">
+<section class="hero navy"><img class="group" src="assets/group.webp" alt="벚꽃길에서 찍은 연구실 단체 사진 / Lab group photo under cherry blossoms" width="2000" height="1126" fetchpriority="high"><div class="wrap"><div class="txt">
+<h1 class="word"><span lang="ko">로봇을 정확하고 안전하게 움직이는 법을 연구합니다</span><span lang="en">We study how to move robots precisely and safely</span></h1>
+<p class="lead"><span lang="ko">DGIST 로봇및기계전자공학과 Motion Control Lab입니다. 사족 로봇과 양팔 로봇, 갠트리 스테이지, 그리고 조향·서스펜션 같은 차량 테스트베드를 직접 만들고 제어합니다.</span><span lang="en">Motion Control Lab, Department of Robotics and Mechatronics Engineering, DGIST. We build and control quadruped and dual-arm robots, gantry stages, and vehicle testbeds for steering and suspension.</span></p>
+<div class="acts"><a class="btn solid" href="research.html"><span lang="ko">연구 둘러보기</span><span lang="en">Explore research</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a class="btn " href="join.html"><span lang="ko">함께하기</span><span lang="en">Join us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div></section>
+<section class="band"><div class="wrap head"><h2 data-r><span lang="ko">네 팀이 함께 연구합니다</span><span lang="en">Four teams, one foundation</span></h2><a class="btn " href="research.html"><span lang="ko">팀별로 자세히</span><span lang="en">See each team</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><div class="strip" id="strip"></div></section>
+<section class="band soft"><div class="wrap demo"><div data-r><h2><span lang="ko">제어가 뭔가요?</span><span lang="en">What is control?</span></h2>
+<p class="lead" style="margin-top:16px"><span lang="ko">기계를 원하는 곳에 정확히 세우는 기술입니다. 현실에는 바람, 마찰, 무게 변화처럼 방해하는 힘이 늘 있습니다. 우리 연구실은 그 힘을 알아내서 지워 버리는 <b>외란 관측기</b>를 깊이 연구합니다. 직접 해 보세요.</span><span lang="en">It is the craft of making a machine stop exactly where you want. In the real world, wind, friction and changing loads always interfere. Our lab specializes in the <b>disturbance observer</b>, which finds those forces and cancels them. Try it yourself.</span></p>
+<div class="ctl"><button class="btn" id="push"><span lang="ko">툭 밀기</span><span lang="en">Push</span></button><button class="btn" id="wind" aria-pressed="true"><span lang="ko">바람</span><span lang="en">Wind</span></button><button class="btn" id="dob" aria-pressed="false" style="--fill:#1673c9"><span lang="ko">외란 관측기</span><span lang="en">Disturbance observer</span></button></div>
+<p class="say" id="say" aria-live="polite"></p></div>
+<div data-r><canvas id="sim" role="img" aria-label="바람에 밀리는 수레와 목표 위치 / A cart pushed by wind and its target position"></canvas></div></div></section>
+<section class="band"><div class="wrap"><div class="head"><h2 data-r><span lang="ko">최근 소식</span><span lang="en">Latest news</span></h2><a class="btn " href="news.html"><span lang="ko">모든 소식</span><span lang="en">All news</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div><div class="feed" id="latest"></div></div></section>
+<section class="ink reach"><canvas id="arm" aria-hidden="true"></canvas><div class="wrap"><div class="txt"><h2 data-r><span lang="ko">로봇을 직접 만지며 배우고 싶다면</span><span lang="en">Want to learn on real robots?</span></h2><p class="lead" style="margin-top:14px"><span lang="ko">석·박사과정 학생을 모집하고 있습니다.</span><span lang="en">We are recruiting M.S. and Ph.D. students.</span></p><div class="acts" style="margin-top:26px"><a class="btn " href="join.html"><span lang="ko">지원 안내</span><span lang="en">How to join</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></div></div>
+<p class="hint"><span lang="ko">로봇 팔이 커서를 따라옵니다</span><span lang="en">The arm follows your cursor</span></p></section>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="data/teams.js?v=9"></script>
+<script src="data/news.js?v=9"></script>
+<script src="js/app.js?v=9"></script>
+<script src="js/art.js?v=9"></script>
+<script src="js/home.js?v=9"></script>
+</body>
+</html>
