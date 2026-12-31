@@ -53,4 +53,4 @@ const loop = (c, f) => { let on = false, last = 0; const t = n => { if (!on) ret
   const s = $("#strip"); s.innerHTML = TEAMS.map((t, i) => `<a href="research.html#${t.id}" class="${i === 1 ? "on" : ""}" style="background:${t.bg};color:${t.fg}"><h3>${L(t.ko, t.en)}</h3><p>${L(t.oneKo, t.oneEn)}</p>${art(t.id)}</a>`).join("");
   const on = e => { const a = e.target.closest("a"); if (a) $$("a", s).forEach(x => x.classList.toggle("on", x === a)) }; s.addEventListener("pointerover", on); s.addEventListener("focusin", on);
 }
-$("#latest").innerHTML = NEWS.filter(n => n.c !== "life" && n.img.length).slice(0, 3).map(newsItem).join("");
+$("#latest").innerHTML = [...NEWS].sort((a, b) => b.d.localeCompare(a.d)).slice(0, 3).map(newsItem).join("");
