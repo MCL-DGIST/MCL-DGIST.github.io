@@ -1,4 +1,5 @@
 // 소식. 새 소식은 맨 위에 추가하세요. 사진은 assets/news/ 에 넣고 파일 이름만 적습니다.
+// 사진마다 설명을 달려면 이름 대신 { f: "14", ko: "설명", en: "Caption" } 로 적습니다. 예) img: [{ f: "14", ko: "개회식" }, "13"]
 // c: paper(논문) award(수상·선정) conf(학회) visit(교류) life(일상) robot(로봇)
 window.NEWS = [
   { d: "2026.09.17", c: "life", ko: "오세훈 교수님 생신을 축하드립니다!", en: "Happy birthday, Professor Oh!", img: ["00"] },

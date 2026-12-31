@@ -204,11 +204,22 @@ html[data-lang=ko] .lang b:first-child, html[data-lang=en] .lang b:last-child { 
 .item .pic { position: relative; width: 100%; border: 0; padding: 0; display: block; overflow: hidden; border-radius: 14px; aspect-ratio: 4/3; background: var(--soft) }
 .item img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease) } .item .pic:hover img { transform: scale(1.06) }
 .item .n { position: absolute; right: 10px; bottom: 10px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 700; padding: 3px 11px; border-radius: 99px }
+.car .track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none } .car .track::-webkit-scrollbar { display: none }
+.car .track button { flex: 0 0 100%; height: 100%; border: 0; padding: 0; background: none; overflow: hidden; scroll-snap-align: start; scroll-snap-stop: always } .car .track button:focus-visible { outline-offset: -4px }
+.car .go { position: absolute; top: 50%; translate: 0 -50%; width: 40px; height: 40px; border: 0; border-radius: 50%; background: #ffffffe6; color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer } .car .go.l { left: 10px } .car .go.r { right: 10px }
+.car .n { pointer-events: none }
+.caps p { margin-top: 10px; font-size: 15px; color: var(--mid) }
+dialog .cap { max-width: min(94vw, 720px); margin: 0; padding: 0 12px; color: #fff; text-align: center; font-size: 16px } dialog .cap:empty { display: none } dialog[open]:has(.cap:not(:empty)) { align-content: center; gap: 12px; padding-bottom: 76px } dialog[open]:has(.cap:not(:empty)) img { max-height: 68dvh }
 .item .when { display: flex; gap: 12px; font-size: 15px; font-weight: 700; margin: 14px 0 4px; font-variant-numeric: tabular-nums } .item .when em { font-style: normal; color: var(--navy-d) }
 .item.text { background: var(--soft); border-radius: 14px; padding: 12px 22px 24px } .item.text p { font-size: 19px; font-weight: 600; line-height: 1.55 }
 .vids .pic::after { content: ""; position: absolute; inset: 0; margin: auto; width: 68px; height: 68px; border-radius: 50%; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/34px no-repeat; transition: transform .4s var(--ease) } .vids .pic:hover::after { transform: scale(1.18) }
 .vids iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 14px } .vids .pic { aspect-ratio: 16/9 } .vids h3 { font-size: 17px; line-height: 1.45 }
 @media (max-width: 900px) { .feed { grid-template-columns: 1fr 1fr } } @media (max-width: 600px) { .feed { grid-template-columns: 1fr } }
+
+.social:empty { display: none } .social .sbar { display: flex; gap: 8px; margin-top: 12px }
+.social button { border: 0; border-radius: 99px; background: var(--soft); color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; min-height: 40px; padding: 0 16px; cursor: pointer } .item.text .social button { background: #fff } .social .like i { font-style: normal } .social .like[aria-pressed="true"] { color: #c62f4b }
+.social ul { list-style: none; margin: 10px 0; padding: 0; max-height: 240px; overflow-y: auto } .social li { font-size: 15px; padding: 6px 0; overflow-wrap: anywhere; white-space: pre-line } .social li time { margin-left: 8px; font-size: 12px; color: var(--mid) }
+.social form { display: grid; gap: 6px; margin-top: 8px } .social input, .social textarea { width: 100%; font: inherit; font-size: 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); resize: vertical } .social form button { justify-self: end } .social .hp { position: absolute; left: -9999px; width: 1px } .social .err:not(:empty) { font-size: 14px; color: #c62f4b }
 
 /* join */
 .proj { display: grid; gap: 0 } .proj li { display: grid; grid-template-columns: 220px 1fr; gap: 4px 24px; padding: 15px 0; border-bottom: 1px solid var(--line) } .proj b { color: var(--navy-d) }
