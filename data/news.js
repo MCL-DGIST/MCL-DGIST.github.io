@@ -13,7 +13,7 @@ window.NEWS = [
   { id: "2026.08.26-01", d: "2026.08.26", c: "life", ko: "하계 워크샵을 다녀왔습니다(8월 26~28일). 맛있는 음식과 다양한 활동으로 다시 연구할 힘을 충전했습니다.", en: "We went on our summer workshop (August 26–28): good food, activities, and new energy for research.", img: ["01"] },
   { d: "2026.08.25", c: "life", ko: "연구실 대청소를 하고 다 함께 한 컷!", en: "A group photo after our big lab cleaning day.", img: ["k09_00"] },
   { d: "2026.08.23", c: "conf", ko: "부산에서 열린 제23회 IFAC World Congress(8월 23~28일)에서 오세훈 교수님과 공태준 통합과정생이 발표했습니다. 도쿄대 Wataru Ohnishi 교수님 연구실 학생들과도 교류했습니다.", en: "At the 23rd IFAC World Congress in Busan (August 23–28), Prof. Oh and Taejune Kong gave presentations. We also met students from Prof. Wataru Ohnishi's lab at the University of Tokyo.", img: ["k02_05", "k02_04", "k02_00", "k02_01", "k02_02", "k02_03", "k02_07", "k02_06"] },
-  { d: "2026.08", c: "life", ko: "하계 인턴 학생들과 함께했습니다. 고생하셨습니다!", en: "Our summer interns. Thank you, everyone!", img: ["k03_00", "k03_02"] },
+  { d: "2026.08", c: "life", ko: "하계 인턴 학생들과 약 4주 동안 함께했습니다. 고생하셨습니다!", en: "Our summer interns spent about four weeks with us. Thank you, everyone!", img: ["k03_00", "k03_02"] },
   { d: "2026.08", c: "life", ko: "이덕진 박사, 윤하은·황지훈 석사의 졸업을 축하합니다!", en: "Congratulations to Deokjin Lee (Ph.D.), Haeun Yoon and Jihoon Hwang (M.S.)!", img: ["k16_01"] },
   { d: "2026.07.22", c: "visit", ko: "DGIST 총장님이 학과 투어 중 연구실을 방문해 주셨습니다.", en: "The President of DGIST visited our lab during a department tour.", img: ["k08_03", "k08_02", "k08_08", "k08_00", "k08_01", "k08_04", "k08_07", "k08_05", "k08_06"] },
   { d: "2026.07.02", c: "life", ko: "윤제권 통합과정생의 생일을 축하했습니다.", en: "We celebrated Jekwon Yoon's birthday at the lab.", img: ["02"] },
