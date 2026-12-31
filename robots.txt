@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mcl-dgist.github.io/sitemap.xml
